@@ -1,5 +1,7 @@
 # Sentinel — Prompt Injection & Compromised AI Agent Detection
 
+**Live demo:** https://prompt-injection-phi.vercel.app/
+
 A single-page web app: a 3D prompt-injection and compromised-agent
 detection dashboard. Dark cyber-security theme, a glowing agent core
 orbited by its input / tool / memory nodes, a client-side detection
