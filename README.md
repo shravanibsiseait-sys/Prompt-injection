@@ -1,6 +1,6 @@
 # Prompt Injection Detection — SENTINEL AI Shield
 
-**Live demo:** https://prompt-injection-phi.vercel.app/
+**Live demo:** https://pr0mpt-injection.vercel.app/
 
 A single-file, self-contained prompt-injection detection demo page: paste a prompt, watch the scanner flag injected instructions, and try the built-in attack samples.
 
